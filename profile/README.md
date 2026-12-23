@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/good-runner-ci/good-runner/main/brand/logo-dark.svg">
   <img src="https://raw.githubusercontent.com/good-runner-ci/good-runner/main/brand/logo-light.svg" alt="good-runner" width="420">
 </picture>
+</p>
 
 **Run GitHub Actions jobs on your own machines, or on machines other people donate.**
 
